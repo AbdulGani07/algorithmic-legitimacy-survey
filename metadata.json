@@ -1,0 +1,6 @@
+{
+  "name": "Algorithmic Legitimacy Survey",
+  "description": "A research survey platform to evaluate citizen trust, trust in digital government systems, and algorithmic legitimacy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
